@@ -18,7 +18,7 @@ The dashboard provides an overview of healthcare service demand, patient waiting
 
 ### 1. Summary View
 
-![Power BI Summary Dashboard](screenshots/summary_dashboard.png)
+![Power BI Summary Dashboard]
 
 The Summary View provides a high-level overview of hospital patient waiting lists and their historical trends.
 
@@ -33,8 +33,7 @@ The Summary View provides a high-level overview of hospital patient waiting list
 
 ### 2. Detailed View
 
-![Power BI Detailed Dashboard](screenshots/detailed_view.png)
-
+![Power BI Detailed Dashboard]
 The Detailed View allows users to explore patient waiting lists through an interactive hierarchical matrix.
 
 **Key Features:**
